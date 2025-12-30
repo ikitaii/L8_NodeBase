@@ -1,0 +1,1 @@
+console.log('Текущий режим:', process.env.MODE);
